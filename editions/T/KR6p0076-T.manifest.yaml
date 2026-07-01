@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR6p0076/T/v1
+canonical_location: https://kanripo.org/bkk/KR6p0076/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 依觀經等明般舟三昧行道往生讚
+  identifiers:
+    krp: KR6p0076
+    cbeta: T47n1981
+    cbeta_old_id: T47n1981
+    authorityid: CA0000237
+    json_key: T1981
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T47/T47n1981.xml
+    old_id: T47n1981
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6p0076_000-T.yaml, hash: 'sha256:cde80ebf3bede3ed7223dbfdcacfbd8960b858fd42df5efa5f379bccecae89f7'}
+  - {seq: 1, filename: KR6p0076_001-T.yaml, hash: 'sha256:6812f22ea3d21da4e540f475ce99fc0d9a54a16f2f9b4a299c045f00365cfb15'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6p0076_000-T.markers.yaml, hash: 'sha256:2c2fe4adff77e85c21a2a131e423fa371d54abc69046315044bfad8071e99e7e'}
+  - {seq: 1, role: markers, filename: assets/KR6p0076_001-T.markers.yaml, hash: 'sha256:a2f70189b4dea041231de3a419505a436dcfe734d402d2e01bbb6b374c8f01df'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6p0076_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 11992
+  label: '依觀經等明般舟三昧行道往生
+
+    讚一卷'
+  type: juan
+  level: 1
+hash: sha256:df767942f3de111464317aed814191eac7cf3a342a3482395c889aedbcc0f3ba

@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6p0076/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 依觀經等明般舟三昧行道往生讚
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T47/T47n1981.xml
+    old_id: T47n1981
+hash: sha256:cde80ebf3bede3ed7223dbfdcacfbd8960b858fd42df5efa5f379bccecae89f7
